@@ -16,6 +16,7 @@ Preserve IDs and exclusions. Save the workflow design, Step 5 handoff, checks, a
 
 Read [START_HERE.md](START_HERE.md) for every stage, resume, decisions, bugs, and pause prompts.
 Follow [TASKER.md](TASKER.md) in stage order.
+Finish Step 8 with [the cleanup checklist](docs/FINAL_CLEANUP.md), existing tests, and an inline before-and-after visual.
 Find continuity under `Jobs/<job>/` and stage results under `Output/<job>/`.
 Let the agent create Input, Jobs, and Output when needed; Git omits empty folders.
 Try the labeled synthetic sources in [Examples](Examples/).

@@ -4,6 +4,7 @@ Enter through AGENTS.md, TASKER.md, and START_HERE.md.
 Read docs/OPERATING_RULES.md, docs/DECISION_RULES.md, docs/WORK_RECORDS.md, and docs/REVIEW_PROTOCOL.md for shared contracts.
 Use METHOD.md, RECONCILIATION.md, CHALLENGE.md, PLANNING.md, BUILD.md, VERIFY.md, VALIDATE.md, and DELIVERY.md by stage.
 Use DEBUG-LEARNING.md for actual defects and advisory learning.
+Read [FINAL_CLEANUP.md](FINAL_CLEANUP.md) for final Step 8 cleanup, test protection, and visual results.
 Preserve root decision.md as the lasting decision ledger and LESSONS.md as advisory records.
 Read the selected job's WORK.md for current status and docs/REVIEW_PROTOCOL.md for checks and actual evidence limits.
 

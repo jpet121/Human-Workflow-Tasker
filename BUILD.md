@@ -40,6 +40,14 @@ Save inputs, environment/tools/actions, target identities, expected/observed res
 Complete tasks only after actual criteria/checks, successful required writes, and reopened saved outputs.
 Preserve good partial work and exact recovery actions after failed or uncertain writes.
 
+## Finish with cleanup
+
+After current build checks pass, perform [the final cleanup step](docs/FINAL_CLEANUP.md) directly on the authorized product.
+Preserve original assertions, contracts, required behavior, and necessary boundaries.
+Rerun affected tests and checks; show separate code, tests, and docs before-and-after results inline in Codex.
+Include net savings, actual verification, and unresolved limits in the existing BUILD_REVIEW and STEP9_HANDOFF.
+Obtain current-built-artifact review below after material cleanup edits; preserve Step 9 whole-result verification and later human acceptance.
+
 ## Obtain current-built-artifact review
 
 Use docs/REVIEW_PROTOCOL.md on the actual current build, independently of earlier design review.
