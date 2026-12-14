@@ -24,7 +24,8 @@ Record each build's decisions in its canonical job ledger and apply changes befo
 Preserve actual reasons, prior choices, source identities, bugs, and applicable advisory lessons.
 Require fresh source-first review and repair at each authorized build stage.
 Keep genuine intended-person validation, owner approval, and external release authority separate.
-Read [the file map](docs/FILES.md) and [build checks](BUILD_VERIFICATION.md).
+Read [the file map](docs/FILES.md) and [review protocol](docs/REVIEW_PROTOCOL.md).
+Use each job's WORK.md for current status; infer no product acceptance from reusable-method maintenance.
 
 Keep books, private jobs, outputs, source-review snapshots, and historical archives outside source publication.
 Supply relevant sources locally; preserve their originals.

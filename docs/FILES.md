@@ -5,7 +5,7 @@ Read docs/OPERATING_RULES.md, docs/DECISION_RULES.md, docs/WORK_RECORDS.md, and 
 Use METHOD.md, RECONCILIATION.md, CHALLENGE.md, PLANNING.md, BUILD.md, VERIFY.md, VALIDATE.md, and DELIVERY.md by stage.
 Use DEBUG-LEARNING.md for actual defects and advisory learning.
 Preserve root decision.md as the lasting decision ledger and LESSONS.md as advisory records.
-Read STATE.md for package-maintenance status and BUILD_VERIFICATION.md for evidence pointers.
+Read the selected job's WORK.md for current status and docs/REVIEW_PROTOCOL.md for checks and actual evidence limits.
 
 Keep selected intake in Input/ or its actual supplied location.
 Keep per-job request/input inventories, WORK, canonical decisions, review/evidence, and History under `Jobs/<job>/`.

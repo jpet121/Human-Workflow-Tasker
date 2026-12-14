@@ -59,4 +59,4 @@ Request Archive or Delete separately; review affected paths before either action
 > Read TASKER.md. Start "Weekly Brief Example" using Examples/Weekly Brief/ as synthetic practice data.
 > Produce Step 4 design only; preserve the example's scope and avoid external actions.
 
-Follow TASKER.md for stage methods, docs/FILES.md for locations, and BUILD_VERIFICATION.md for current cleanup evidence.
+Follow TASKER.md for stage methods, docs/FILES.md for locations, and docs/REVIEW_PROTOCOL.md for source-first checks.
