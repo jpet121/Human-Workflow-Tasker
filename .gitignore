@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.log
+DBG-*.json
+.venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+/Input/
+/Jobs/
+/Output/
+/References/*
+!/References/README.md
