@@ -20,12 +20,11 @@ Keep planning completeness, approval, build authority, release authority, and hu
 
 Inspect existing usable work, tools, repository instructions, available skills, and settled choices.
 Honor actual language, platform, format, and delivery mandates.
-Resolve the primary-language decision from requirements and the simplest-solution handoff before planning dependent implementation.
-When missing, choose and justify Python only, Rust only, or Python + Rust within the actual constraints.
-Use no-custom-code applicability when existing tools or ordinary files already meet the outcome.
-Record once in the job decision ledger; reference execution form, rationale, and language responsibilities in the plan and STEP8_HANDOFF.
-Separate application languages from incidental utilities, build compilers, developer dependencies, and end-user runtimes.
-Schedule prerequisites when first needed; keep essential unknowns or language conflicts explicit.
+Resolve the execution/language decision from requirements and the simplest-solution handoff before dependent implementation planning.
+Select and justify Python only, Rust only, or Python + Rust when missing; record justified no-custom-code applicability.
+Save rationale, source IDs, responsibilities, assumptions, and revisit trigger once in the job decision ledger.
+Reference that decision in the plan and STEP8_HANDOFF; distinguish primary languages, incidental utilities, compilers, developer dependencies, and end-user runtimes.
+Phase prerequisites when first needed; preserve required versions and unresolved conflicts.
 Justify each component, dependency, runtime, service, or skill through a current obligation or engineering need.
 Use ordinary files and a capable agent when sufficient.
 For material choices, record constraints, simpler alternatives, deciding evidence, impacts, assumptions/measurements, decision owner, and revisit condition.

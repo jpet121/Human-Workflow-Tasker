@@ -26,8 +26,7 @@ Preserve essential public assets and provide deliberately selected safe practice
 Keep originals unchanged and label synthetic exclusion canaries unmistakably synthetic.
 
 Adapt instructions to actual packaged locations and included resources.
-Carry the language decision reference and actual build/run prerequisites into setup instructions and delivery evidence.
-Distinguish end-user runtimes from developer compilers and utilities; verify setup for the selected delivery form.
+Carry the decision reference and build/run prerequisites into setup and delivery evidence; verify setup for the packaged form.
 Replace private-working-input assumptions with necessary safe public practice setup and valid links.
 Preserve earlier instructions and actual human evidence; assess changed meaning and affected setup/technical/human rechecks.
 Keep audit inventories inside reports/manifests rather than the ordinary person's flow.
