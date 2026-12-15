@@ -1,6 +1,6 @@
 # Cost review — synthetic Step 4 design
 
-Design revision D1, derived from this folder's requirements and solution. First use: supply the cost notes, identify the current source and ask a file-access agent to create a separate draft review. Show qualifying costs, total, pending questions, and where the draft is saved. On return, read saved work and preserve prior revisions if content changes.
+Design revision D1, derived from this folder's requirements and solution. First use: supply cost notes and identify the current source. Ask a file-access agent to create a separate draft review. Show qualifying costs, total, pending questions, and where the draft is saved. On return, read saved work and preserve prior revisions if content changes.
 
 Mapping:
 
@@ -9,4 +9,4 @@ Mapping:
 - R-03 / AC-03: draft proposes the Reviewer as final approval actor. This role choice is unapproved; no decision was supplied. A draft stays pending until actual authorized approval.
 - Source preservation clause: retain original notes/requirements; keep separate output and prior material revision. No email/publication/deletion controls are supplied.
 
-States: empty input requests the missing cost notes; invalid currency/value is flagged without silently coercing the source; draft shows the unresolved approval actor; paused work retains source identities, current result and exact next action. A correction reopens affected totals/approval evidence. These are specifications; no real cost product, rendering or intended-user check was run.
+States: empty input requests missing cost notes. Flag invalid currency/value without silently coercing the source. Show the unresolved approval actor in the draft. Retain source identities, current result, and the exact next action when paused. A correction reopens affected totals/approval evidence. These are specifications; no real cost product, rendering or intended-user check was run.

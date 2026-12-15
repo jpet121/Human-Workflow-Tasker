@@ -2,7 +2,7 @@
 
 Project: Cost Review; milestone M1. This is practice data, not real owner approval or product authority. Output form: ordinary local Markdown cost review, no app.
 
-R-01: produce a separate review containing qualifying costs and a total. AC-01: given USD costs 99, 100 and 120, the qualifying list is 100 and 120 and the total is 220 USD.
+R-01: produce a separate review containing qualifying costs and a total. AC-01: given USD costs 99, 100 and 120, the qualifying list is 100 and 120. Show 220 USD as the total.
 
 R-02: include costs greater than or equal to 100 USD. AC-02: 99 USD is excluded; exactly 100 USD and 120 USD are included. Preserve the inclusive operator and currency.
 
