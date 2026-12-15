@@ -15,3 +15,14 @@ Keep this step as file instructions; require no custom cleanup runtime.
 Record the reason: reduce overhead and avoid repeated tool-building cycles.
 Apply through AGENTS.md, BUILD.md, README.md, docs/FILES.md, and docs/FINAL_CLEANUP.md.
 Preserve all other stage, human acceptance, and release authority boundaries.
+
+## HWT-002: carry the language decision through BUILD
+
+Record the owner's decision dated 2026-12-14 as operative for reusable tasker behavior.
+Resolve execution form and the justified Python-only, Rust-only, or combined choice from requirements and simplest-solution evidence.
+Preserve justified no-custom-code applicability for existing tools or ordinary files.
+Record once in the job decision ledger; reference it through design, planning, build, verification, and delivery.
+Separate application languages, incidental utilities, developer compilers, and end-user runtimes; phase prerequisites when needed.
+Recheck the decision before implementation; preserve actual mandates, essential unknowns, and existing stage authority.
+Record the reason: close the missing language decision before implementation.
+Apply through METHOD.md, PLANNING.md, BUILD.md, VERIFY.md, and DELIVERY.md; preserve HWT-001 cleanup and all earlier decisions.

@@ -8,6 +8,11 @@ Use explicit Step 8 or recorded stage-range authority to produce real selected d
 Read current WORK, baseline/design, IMPLEMENTATION_PLAN.md, STEP8_HANDOFF.md, governing decisions/amendments, and relevant Step 6 evidence.
 Verify complete requirement/child-case/prose/failure coverage, actual authority, selected policy/profile/tools/skills, assets, targets, and existing work.
 Inspect evidence behind readiness rather than accepting filenames or PASS assertions.
+Recheck the primary-language decision against current requirements, selected solution, and STEP8_HANDOFF before implementation.
+Require Python only, Rust only, Python + Rust, or justified no-custom-code applicability, with rationale and component responsibilities.
+Resolve missing choices through planning before dependent implementation; reuse a justified existing decision.
+Confirm required build tools and runtimes when first needed; distinguish deferred prerequisites and incidental utilities.
+Carry the decision reference, actual tool versions, and execution limits into BUILD_REVIEW and STEP9_HANDOFF.
 Hold only dependent execution for missing essentials, stale review, material conflicts, or unavailable mandatory capability.
 Continue independent authorized work and precise read-only preflight.
 Return material owner amendments through source preservation, reconciliation, and affected fresh interpretation before dependent production.

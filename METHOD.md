@@ -7,6 +7,8 @@ Turn current requirements and the chosen simplest solution into a useful human-w
 
 Identify outcome, intended person, environment, requirements/cases, solution, exclusions, failures, decisions, and actual approval status.
 Accept equivalent clear source packages without renaming upstream tools or repeating settled discovery.
+Carry the selected execution form, primary-language decision reference, rationale, and build/run prerequisites into the design and handoff.
+Flag missing language decisions for resolution before planning dependent implementation; preserve settled justified choices.
 Record missing information and contradictions by affected ID; continue unaffected design.
 Keep requirement changes explicit for reconciliation rather than simplifying away obligations.
 
