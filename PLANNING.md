@@ -6,7 +6,7 @@ Keep product implementation outside this stage.
 
 ## Establish current scope
 
-Read the actual planning request, WORK, governing baseline, selected solution/workflow, STEP6_REVIEW.md, and STEP7_HANDOFF.md.
+Read the actual planning request, WORK, governing baseline, selected solution/workflow, the selected job's STEP6_REVIEW.md, and the selected job's STEP7_HANDOFF.md.
 Inspect relevant finding dispositions/rechecks, decisions, approval/lock receipts, assets, and any selected policy/profile.
 Verify source parents, current identities, and evidence behind readiness claims.
 Inventory every requirement, child case, supplemental duty, and failure/finding ID before decomposing work.

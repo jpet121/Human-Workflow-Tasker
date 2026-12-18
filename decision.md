@@ -26,3 +26,7 @@ Separate application languages, incidental utilities, developer compilers, and e
 Recheck the decision before implementation; preserve actual mandates, essential unknowns, and existing stage authority.
 Record the reason: close the missing language decision before implementation.
 Apply through METHOD.md, PLANNING.md, BUILD.md, VERIFY.md, and DELIVERY.md; preserve HWT-001 cleanup and all earlier decisions.
+
+## HWT-003 · 2026-12-18
+
+Owner authorized the three token reductions for reusable operation. Agent implementation replaces broad guide reads with stage routes, List summaries and verified ledger reuse. Reduce repeated context while retaining all evidence checks, HWT-001, HWT-002 and job authority. No job resumed.

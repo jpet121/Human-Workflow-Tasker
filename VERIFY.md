@@ -1,7 +1,7 @@
 # Step 9: verify the complete result
 
 Apply the shared operating, decision, record, and review protocols under actual Step 9 or stage-range authority.
-Read current WORK, plan, STEP9_HANDOFF.md, complete governing scope, actual build, and current review/repair evidence.
+Read current WORK, plan, the selected job's STEP9_HANDOFF.md, complete governing scope, actual build, and current review/repair evidence.
 Apply operative decisions before affected checks.
 
 ## Establish the subject and coverage

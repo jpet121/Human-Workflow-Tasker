@@ -1,7 +1,5 @@
 # Keep records in their canonical homes
 
-Use the following ownership map throughout the job.
-
 | Record | Owns |
 | --- | --- |
 | Canonical baseline | Operative requirements and acceptance meaning |
@@ -11,6 +9,8 @@ Use the following ownership map throughout the job.
 | WORK.md | Overall checkpoint, record links, impacts, bugs, learning, and next action |
 
 ## Save useful continuity
+
+Start WORK.md with List. Refresh stage, pause or unknown, gates and exact next action or pointer at every checkpoint. Resume requires the full checkpoint.
 
 Record job/title, exact request and stage authorization, selected inputs/outputs, and meaningful identities.
 Keep requirement/case/finding IDs, canonical decision path, relevant applied/pending entries, and current effects visible.
@@ -55,5 +55,5 @@ Preserve the current usable baseline until its replacement is complete and label
 Update handoff identities and consumers consistently after material changes.
 Keep source/remit changes separate from baseline-only corrections when maintaining neutral reviewer packets.
 Preserve old findings and reasons instead of rewriting transitions.
-Follow docs/REVIEW_PROTOCOL.md for fresh interpretation versus anchored rechecks after changes.
-Follow DEBUG-LEARNING.md for concrete defects and local corrections.
+After changes follow [review protocol](REVIEW_PROTOCOL.md) for fresh interpretation versus anchored rechecks.
+For concrete defects or local corrections follow [debug guidance](../DEBUG-LEARNING.md).

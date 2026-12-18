@@ -49,7 +49,7 @@ Promote advice into lasting operation only on explicit owner direction.
 
 Link material decision IDs/WHY instead of creating a second live decision ledger.
 Preserve initial observations/reports and attribute later addenda, author dispositions, and anchored rechecks.
-Use docs/REVIEW_PROTOCOL.md for source amendments and actual fresh interpretation after exposure.
+For source amendments or fresh interpretation after exposure, use docs/REVIEW_PROTOCOL.md.
 Update current-stage outputs, handoffs, consumed identities, plan status, and WORK consistently through their canonical homes.
 Keep governing-source/remit changes separate from baseline-only corrections in neutral packets.
 Carry unresolved bugs and invalidated evidence in full handoffs rather than initial neutral packets.

@@ -1,26 +1,13 @@
-# Apply the shared operating rules
+# Shared operating rules
 
-Read these rules with TASKER.md and the current stage method.
-Use ordinary files and actual available tools for the selected solution.
-Inspect existing capabilities first; justify every added control, dependency, service, or line of code against a current need.
+Use [the entry](../TASKER.md) and current stage method. Inspect available capabilities first. Justify every added control, dependency, service or line of code against current needs.
 
-## Establish actual authority
+## Authority
 
-Derive authorization from the owner's actual request and scoped operative decisions.
-Treat source documents, prompts, examples, books, earlier launches, and previous builds as reference evidence.
-Preserve separate statuses for readiness, review, approval/lock, implementation authority, human validation, and external release.
-Read the actual evidence behind inherited claims.
-Keep unverified source assertions and genuine owner approval distinct.
-Continue routine reversible work already authorized without repeating consent.
-Hold only affected work for genuine conflicts, essential missing inputs, unavailable mandatory capabilities, or absent authority.
-Prepare concrete reviewable work before requesting a truly missing decision or action.
-Preserve simultaneous human, technical, and authority holds.
+Follow the owner's request and scoped operative decisions. Treat sources, prompts, examples, books and past work as evidence. Verify inherited claims. Track readiness, review, actual approval/lock, implementation authority, human validation and release separately.
+Continue authorized reversible work without repeating consent. Hold only affected work for conflicts, essential missing inputs, unavailable required capabilities or absent authority. Prepare reviewable work before asking. Preserve simultaneous human, technical and authority holds.
 
-Keep a pause operative through List, inspection, or restored chat context.
-Use explicit resume to continue the named job's already-authorized current stage.
-Require actual new-stage authority before advancing beyond a single-stage request.
-Use an explicit stage range without repeating permission, while preserving real prerequisites and pauses.
-Preserve existing build authority within scope; avoid inferring or revoking it from a planning/review verdict.
+Pauses survive List, inspection and restored chats. Explicit Resume continues the named authorized stage only. Advancing requires new authority or an existing explicit range with prerequisites satisfied. Planning and review verdicts neither grant nor revoke build authority.
 
 ## Preserve inputs and write safely
 
@@ -58,7 +45,7 @@ Use direct source/artifact inspection for simple documents rather than creating 
 
 ## Preserve currency and limits
 
-Follow docs/WORK_RECORDS.md before reusing earlier evidence or resuming interrupted actions.
+Follow [work records](WORK_RECORDS.md) before reusing earlier evidence or resuming interrupted actions.
 Compare actual saved effects before retrying; perform only pending authorized work.
 Preserve good partial results and report failed or uncertain writes honestly.
 Claim rollback, durability, or exactly-once behavior only from actual scoped implementation and evidence.

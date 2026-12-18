@@ -1,15 +1,23 @@
-# Operate Human Workflow Tasker
+# Human Workflow Tasker
 
-Use a capable file-access agent to operate the ordinary files in this workspace.
-Preserve current requirements, selected solution, scope, IDs, exact units, exclusions, and actual approval status.
-Start with Step 4 unless the owner requests another stage or an explicit stage range.
-Keep reusable-method construction authority separate from authority for future projects.
+Use ordinary files. Preserve requirements, selected solution, IDs, units, scope, exclusions and actual approval. Method construction grants no future project authority.
+For List alone follow [entry](AGENTS.md) and stop.
+For human prompts consult [START_HERE.md](START_HERE.md).
+Read [operating rules](docs/OPERATING_RULES.md), [decision rules](docs/DECISION_RULES.md) and [record rules](docs/WORK_RECORDS.md).
+For Step 5 packet preparation, Steps 6 and 8, material repairs, fresh interpretation or independent review follow [review protocol](docs/REVIEW_PROTOCOL.md).
 
-Read [START_HERE.md](START_HERE.md) for human prompts.
-Read [docs/OPERATING_RULES.md](docs/OPERATING_RULES.md), [docs/DECISION_RULES.md](docs/DECISION_RULES.md), and the selected job's WORK.md before affected work.
-Follow [docs/WORK_RECORDS.md](docs/WORK_RECORDS.md) for shared records and [docs/REVIEW_PROTOCOL.md](docs/REVIEW_PROTOCOL.md) for independent review.
+## Select the job
 
-## Follow the stage order
+Identify project, stage, sources and outcome. If ambiguous, list job labels and ask only for the missing choice.
+Resume an existing job across stages. For new work choose a unique readable single directory label. Create Jobs/<label>/ with Inputs/, decision.md and WORK.md retaining the exact title. Create Output/<label>/.
+Copy only selected inputs without overwriting originals. Preserve provenance and identities. Link large shared references by exact identity where appropriate.
+Read the selected job's WORK.md and apply operative root and job decisions before affected actions.
+Keep reasons, status, verdicts and checkpoints in their canonical records.
+For defects or local learning use [debug guidance](DEBUG-LEARNING.md). Lessons remain advisory.
+
+## Follow the authorized stage
+
+Start at Step 4 unless directed otherwise. Read only the applicable stage method and triggered guides.
 
 | Stage | Read | Save under `Output/<job>/` |
 | --- | --- | --- |
@@ -22,35 +30,11 @@ Follow [docs/WORK_RECORDS.md](docs/WORK_RECORDS.md) for shared records and [docs
 | 10 Human validation | [VALIDATE.md](VALIDATE.md) | HUMAN_TASK.md; HUMAN_VALIDATION.md; STEP11_HANDOFF.md |
 | 11 Delivery and maintenance | [DELIVERY.md](DELIVERY.md) | DELIVERY_MANIFEST.json; DELIVERY_REPORT.md |
 
-Accept equivalent selected formats and locations by actual role; record their mapping.
-Verify preceding inputs and real gates rather than inferring completion from filenames.
-Stop a single-stage request at its handoff or actual pending gate.
-Continue an explicitly authorized stage range only as its current prerequisites permit.
-Preserve pauses, resource limits, and genuine approval or human gates.
-Treat a generic resume or next-action label as current-stage continuity, not new-stage authority.
+Map equivalent formats and paths by actual role. Verify prerequisites and evidence behind gates. Stop at handoff or pending gate unless an authorized range and current prerequisites allow continuation. Honor pauses, limits and actual human or approval gates.
+Before Step 9 handoff follow [mandatory Step 8 cleanup](docs/FINAL_CLEANUP.md).
 
-## Select and preserve the job
+## Continuity
 
-Identify the actual project, requested stage, selected sources, and intended outcome.
-List Jobs/ directory labels when selection is unclear; ask only for the missing choice.
-Resume the named existing job instead of restarting it to enter another stage.
-For new work, use a distinct readable single-directory label and preserve the exact title in WORK.md.
-Create `Jobs/<label>/Inputs/`, `Jobs/<label>/decision.md`, WORK.md, and `Output/<label>/`.
-Copy selected inputs without overwriting originals; preserve provenance and meaningful identities.
-Link large shared references by exact identity when appropriate.
-Keep unrelated neighboring inputs outside the selection.
-
-Apply operative root and job decisions before the next affected action.
-Keep decision facts/WHY, task status, stage verdicts, and checkpoints in their canonical homes.
-Use [DEBUG-LEARNING.md](DEBUG-LEARNING.md) for actual defects and useful local learning.
-Treat LESSONS.md as advisory records, not authority to alter requirements or global operation.
-
-## Pause, resume, and finish
-
-List only needed WORK status and next-action summaries; keep inspection read-only.
-On explicit resume, compare current sources, decisions, saved effects, stage evidence, and handoffs before continuing authorized work.
-Preserve prior versions and reopen only affected obligations.
-Save completed work, pending gates, output links, and one exact next action at meaningful checkpoints.
-Report what is designed, built, checked, or waiting.
-Keep implementation, technical verification, actual human validation, approval, and release distinct.
-Read [docs/FILES.md](docs/FILES.md) for maintained routes, preserved data, references, and historical build evidence.
+Keep inspection read-only. Explicit Resume continues only the authorized current stage. Compare sources, decisions, saved effects, stage evidence and handoffs. Preserve earlier versions and reopen affected obligations only.
+Checkpoint completed work, pending gates, output links and one exact next action. Report designed, built, checked and waiting scope. Separate implementation, verification, human validation, approval and release.
+For maintenance or file lookup read [file map](docs/FILES.md).

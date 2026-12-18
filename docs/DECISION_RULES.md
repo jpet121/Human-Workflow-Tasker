@@ -1,9 +1,8 @@
-# Record decisions and apply their effects
+# Apply and record decisions
 
-Use root decision.md for lasting tasker operation and `Jobs/<job>/decision.md` for that build's material choices.
-Retain an existing documented canonical equivalent without creating an alias or renaming user data.
-Read applicable logs at Start, Resume, before consequential changes, and when agreements are unclear.
-Use WORK summaries alone for read-only List when sufficient.
+Check [root policy](../decision.md) and Jobs/<job>/decision.md at Start, Resume and before consequential changes. Keep documented equivalents without aliases or renaming.
+Reread fully unless this context retains a complete read for the same job, scope and path with a fresh SHA-256 matching that read. Always reread on conflict or uncertainty. Verify actual effects.
+List needs only sufficient WORK summaries.
 
 ## Record one canonical choice
 
@@ -51,4 +50,4 @@ Reuse mapped IDs on repeated migration rather than duplicating entries.
 Preserve conflicting logs and identify actual authority; avoid choosing a winner by date or filename.
 Keep legacy assurance historical until supported current rechecks.
 
-Follow docs/REVIEW_PROTOCOL.md when selecting governing decision portions for fresh initial contexts.
+Follow [review protocol](REVIEW_PROTOCOL.md) when selecting governing decision portions for fresh initial contexts.

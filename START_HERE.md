@@ -10,6 +10,9 @@ Use the same job throughout Steps 4–11.
 > Read TASKER.md. Start Step 4 for "My job" using [selected sources].
 > Preserve IDs and exclusions. Save the human-workflow design, Step 5 handoff, checks, and checkpoint.
 
+**List only**
+> Follow AGENTS.md for List. Show recorded status without resuming.
+
 **List and resume:**
 > Read TASKER.md. List jobs, then resume "My job" from WORK.md within its recorded authority.
 > Apply operative decisions and inspect changed inputs before continuing.
@@ -41,7 +44,7 @@ Preserve pending human validation and full-acceptance limits during any independ
 > For "My job", record this decision: <change and scope>. My reason is <actual reason, if supplied>.
 > Preserve the previous choice and apply the operative change before the next affected action.
 
-Use `Jobs/<job>/decision.md`, or its documented existing canonical equivalent, for build choices.
+Use the selected job ledger at `Jobs/<job>/decision.md`, or its documented existing canonical equivalent, for build choices.
 Use root decision.md for lasting tasker operation.
 Keep WORK references and applied/pending effects separate from the decision ledger.
 
@@ -59,4 +62,4 @@ Request Archive or Delete separately; review affected paths before either action
 > Read TASKER.md. Start "Weekly Brief Example" using Examples/Weekly Brief/ as synthetic practice data.
 > Produce Step 4 design only; preserve the example's scope and avoid external actions.
 
-Follow TASKER.md for stage methods, docs/FILES.md for locations, and docs/REVIEW_PROTOCOL.md for source-first checks.
+Follow TASKER.md for stage methods. For file lookup see docs/FILES.md. For source-first checks follow docs/REVIEW_PROTOCOL.md.

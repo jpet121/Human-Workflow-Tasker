@@ -71,5 +71,5 @@ Carry contradictions, proposed changes, relevant decision records/IDs, actual ve
 Use ready for Step 5 only when design obligations are accounted for without hidden material blockers.
 Otherwise report draft, provisional/blocked, or paused scope.
 Reopen both saved files and check source-to-design omissions, reverse authority, and concrete normal/exception cases.
-Use DEBUG-LEARNING.md for supported defects and preserve earlier material revisions.
+For supported defects use DEBUG-LEARNING.md. Preserve earlier material revisions.
 Checkpoint actual results and stop at the Step 5 handoff unless that stage is already authorized.

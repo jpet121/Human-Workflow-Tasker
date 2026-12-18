@@ -1,12 +1,11 @@
 # Locate Human Workflow records
 
-Enter through AGENTS.md, TASKER.md, and START_HERE.md.
-Read docs/OPERATING_RULES.md, docs/DECISION_RULES.md, docs/WORK_RECORDS.md, and docs/REVIEW_PROTOCOL.md for shared contracts.
-Use METHOD.md, RECONCILIATION.md, CHALLENGE.md, PLANNING.md, BUILD.md, VERIFY.md, VALIDATE.md, and DELIVERY.md by stage.
-Use DEBUG-LEARNING.md for actual defects and advisory learning.
-Read [FINAL_CLEANUP.md](FINAL_CLEANUP.md) for final Step 8 cleanup, test protection, and visual results.
-Preserve root decision.md as the lasting decision ledger and LESSONS.md as advisory records.
-Read the selected job's WORK.md for current status and docs/REVIEW_PROTOCOL.md for checks and actual evidence limits.
+Links resolve from this guide. Workspace paths below start at the tasker root.
+[Entry](../AGENTS.md) routes List. [Tasker](../TASKER.md) maps Steps 4–11 to methods and generated outputs. [Prompts](../START_HERE.md) serve human operators.
+Shared guides cover [operations](OPERATING_RULES.md), [decisions](DECISION_RULES.md), [records](WORK_RECORDS.md) and [review](REVIEW_PROTOCOL.md).
+For defects or learning use [debug guidance](../DEBUG-LEARNING.md).
+Before Step 9 follow [mandatory Step 8 cleanup](FINAL_CLEANUP.md) for test protection and visual results.
+Preserve [lasting decisions](../decision.md) and [advisory lessons](../LESSONS.md). Job status lives in each WORK.md.
 
 Keep selected intake in Input/ or its actual supplied location.
 Keep per-job request/input inventories, WORK, canonical decisions, review/evidence, and History under `Jobs/<job>/`.
@@ -15,6 +14,6 @@ Preserve existing canonical equivalents and source-qualified IDs.
 Treat Examples/Weekly Brief/ and Examples/Reconciliation/ as synthetic practice sources.
 Preserve Examples requirements and selected source bytes.
 
-Read References/README.md before supplying selected evidence.
+Before supplying selected evidence read [reference guidance](../References/README.md).
 Keep private historical source-review snapshots and maintenance archives outside this public template.
 Use actual governing sources for each job; infer no prior approval from omitted history.

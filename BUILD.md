@@ -5,7 +5,7 @@ Use explicit Step 8 or recorded stage-range authority to produce real selected d
 
 ## Preflight actual execution
 
-Read current WORK, baseline/design, IMPLEMENTATION_PLAN.md, STEP8_HANDOFF.md, governing decisions/amendments, and relevant Step 6 evidence.
+Read current WORK, baseline/design, the selected job's IMPLEMENTATION_PLAN.md, the selected job's STEP8_HANDOFF.md, governing decisions/amendments, and relevant Step 6 evidence.
 Verify complete requirement/child-case/prose/failure coverage, actual authority, selected policy/profile/tools/skills, assets, targets, and existing work.
 Inspect evidence behind readiness rather than accepting filenames or PASS assertions.
 Recheck Python-only, Rust-only, combined, or no-custom-code applicability against current requirements, solution, and STEP8_HANDOFF before implementation.
