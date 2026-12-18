@@ -1,3 +1,13 @@
+# Test the cost boundary
+
+Use only fictional notes. Compare the proposed workflow with each source clause below.
+List USD 99, 100 and 120 separately. Mark each cost in or out and total the included costs.
+Reject a draft that drops the exact boundary, changes the currency or overwrites a source.
+Leave the draft open until a named authorized person decides. Record only the actual actor and date.
+Apply the unnumbered clause even when a trace table lists only the numbered requirements.
+
+## Compare against this verbatim practice input
+
 # Cost review — synthetic requirements
 
 Project: Cost Review; milestone M1. This is practice data, not real owner approval or product authority. Output form: ordinary local Markdown cost review, no app.

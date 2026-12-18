@@ -7,7 +7,7 @@ Use [the entry](../TASKER.md) and current stage method. Inspect available capabi
 Follow the owner's request and scoped operative decisions. Treat sources, prompts, examples, books and past work as evidence. Verify inherited claims. Track readiness, review, actual approval/lock, implementation authority, human validation and release separately.
 Continue authorized reversible work without repeating consent. Hold only affected work for conflicts, essential missing inputs, unavailable required capabilities or absent authority. Prepare reviewable work before asking. Preserve simultaneous human, technical and authority holds.
 
-Pauses survive List, inspection and restored chats. Explicit Resume continues the named authorized stage only. Advancing requires new authority or an existing explicit range with prerequisites satisfied. Planning and review verdicts neither grant nor revoke build authority.
+Preserve pauses across List, inspection and restored chats. Resume only the named authorized stage. Advance with new authority or within an explicit range after meeting its prerequisites. Keep build authority independent of planning and review verdicts.
 
 ## Preserve inputs and write safely
 

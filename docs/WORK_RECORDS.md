@@ -10,7 +10,7 @@
 
 ## Save useful continuity
 
-Start WORK.md with List. Refresh stage, pause or unknown, gates and exact next action or pointer at every checkpoint. Resume requires the full checkpoint.
+Start WORK.md with List. Refresh stage, pause or unknown, gates and exact next action or pointer at every checkpoint. Read the full checkpoint for Resume.
 
 Record job/title, exact request and stage authorization, selected inputs/outputs, and meaningful identities.
 Keep requirement/case/finding IDs, canonical decision path, relevant applied/pending entries, and current effects visible.

@@ -29,4 +29,6 @@ Apply through METHOD.md, PLANNING.md, BUILD.md, VERIFY.md, and DELIVERY.md; pres
 
 ## HWT-003 · 2026-12-18
 
-Owner authorized the three token reductions for reusable operation. Agent implementation replaces broad guide reads with stage routes, List summaries and verified ledger reuse. Reduce repeated context while retaining all evidence checks, HWT-001, HWT-002 and job authority. No job resumed.
+Record the owner's authorization for three reusable token reductions. Attribute implementation to the agent.
+Use stage routes, List summaries and verified ledger reuse to reduce repeated context.
+Keep every evidence check, HWT-001, HWT-002 and job authority intact. Record no job resumption for this change.

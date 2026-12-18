@@ -1,8 +1,8 @@
 # Apply and record decisions
 
-Check [root policy](../decision.md) and Jobs/<job>/decision.md at Start, Resume and before consequential changes. Keep documented equivalents without aliases or renaming.
-Reread fully unless this context retains a complete read for the same job, scope and path with a fresh SHA-256 matching that read. Always reread on conflict or uncertainty. Verify actual effects.
-List needs only sufficient WORK summaries.
+Check [root policy](../decision.md) and Jobs/<job>/decision.md at Start and Resume. Recheck both before consequential changes. Keep documented equivalents without aliases or renaming.
+Reread fully unless this context retains the complete text for the same job, scope and path. Verify a fresh SHA-256 match before reuse. Always reread on conflict or uncertainty. Verify actual effects.
+For List, use only sufficient WORK summaries.
 
 Before recording a choice, read [writing rules](DECISION_WRITING.md).
 
@@ -34,3 +34,14 @@ Keep the plan's task status, WORK checkpoint/bugs/learning, and decision authori
 For legacy migration, follow [migration safeguards](LEGACY_MIGRATION.md) before editing.
 
 Follow [review protocol](REVIEW_PROTOCOL.md) when selecting governing decision portions for fresh initial contexts.
+
+## Apply the standing decisions
+
+Read the original entries before using this checklist. Preserve their dates, authority and reasons.
+
+- HWT-001. Complete direct cleanup in Step 8 before Step 9. Retain tests, class policy, functionality and inline visual results.
+- HWT-002. Resolve execution form from the approved requirements and solution. Justify Python, Rust, both or no custom code.
+- Record the choice once in the job ledger. Reference it through design, planning, implementation, verification and delivery.
+- Distinguish application languages from incidental tools, developer compilers and end-user runtimes. Recheck prerequisites before implementation.
+- HWT-003. Route reads by stage. Use List summaries and reuse only verified ledger reads. Keep every evidence check.
+- Preserve HWT-001 and HWT-002 when saving context. Never infer job resumption from workspace maintenance.

@@ -11,6 +11,9 @@ Use the same job throughout Steps 4–11.
 > Preserve IDs and exclusions. Save the human-workflow design, Step 5 handoff, checks, and checkpoint.
 
 **List only**
+
+For a read-only summary, run `python3 list_jobs.py` here (Windows `py -3 list_jobs.py`). Exit 1 flags checkpoints needing inspection. Check unclear entries against WORK.md. This command reports saved text without validating current status.
+
 > Follow AGENTS.md for List. Show recorded status without resuming.
 
 **List and resume:**
@@ -23,7 +26,7 @@ Find the built product at its selected location, defaulting to `Output/<job>/Bui
 ## Request the next stage
 
 Use the stage's current preceding handoff and actual governing sources.
-Replace the job name and stage as needed:
+Insert the selected job and authorized stage in these prompts.
 
 - `Read TASKER.md. Reconcile "My job" at Step 5 from its current Step 4 package.`
 - `Read TASKER.md. Challenge "My job" at Step 6 using current governing originals and the Step 5 package.`

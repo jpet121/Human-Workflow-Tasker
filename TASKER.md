@@ -10,7 +10,7 @@ For Step 5 packet preparation, Steps 6 and 8, material repairs, fresh interpreta
 
 Identify project, stage, sources and outcome. If ambiguous, list job labels and ask only for the missing choice.
 Resume an existing job across stages. For new work choose a unique readable single directory label. Create Jobs/<label>/ with Inputs/, decision.md and WORK.md retaining the exact title. Create Output/<label>/.
-Copy only selected inputs without overwriting originals. Preserve provenance and identities. Link large shared references by exact identity where appropriate.
+Copy only selected inputs without overwriting originals. Preserve provenance and identities. When linking large shared references, record their exact identities.
 Read the selected job's WORK.md and apply operative root and job decisions before affected actions.
 Keep reasons, status, verdicts and checkpoints in their canonical records.
 For defects or local learning use [debug guidance](DEBUG-LEARNING.md). Lessons remain advisory.
