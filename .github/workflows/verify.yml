@@ -1,0 +1,45 @@
+name: Workflow guide checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check links, stage routes and private folders
+        shell: python3 -I {0}
+        run: |
+          from pathlib import Path
+          import re
+          import subprocess
+
+          tracked = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          links = 0
+          for name in filter(None, tracked):
+              p = Path(name)
+              if p.parts[0].lower() in {'input', 'output', 'jobs'} or (
+                  p.parts[0].lower() == 'references' and name != 'References/README.md'
+              ):
+                  raise SystemExit('Private workspace content tracked')
+              if p.suffix.lower() != '.md':
+                  continue
+              for ref in re.findall(r'\]\(([^)]+)\)', p.read_text(encoding='utf-8')):
+                  if ref.startswith(('https://', 'http://', '#')):
+                      continue
+                  target = (p.parent / ref.split('#')[0].strip('<>')).resolve()
+                  if not target.is_relative_to(Path.cwd()) or not target.exists():
+                      raise SystemExit(f'Broken or external local reference in {name}')
+                  links += 1
+
+          methods = ['METHOD', 'RECONCILIATION', 'CHALLENGE', 'PLANNING',
+                     'BUILD', 'VERIFY', 'VALIDATE', 'DELIVERY']
+          tasker = Path('TASKER.md').read_text(encoding='utf-8')
+          rows = re.findall(r'^\| (\d+) [^|]+\| [^|]*?\]\(([^)]+)\)', tasker, re.M)
+          expected = [(str(n), method + '.md') for n, method in enumerate(methods, 4)]
+          if rows != expected or 'docs/FINAL_CLEANUP.md' not in tasker:
+              raise SystemExit('Check stage order, guide mapping and final cleanup')
+          print(f'Passed {links} local links, eight stage routes and private-folder exclusions')
