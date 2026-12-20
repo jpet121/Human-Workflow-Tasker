@@ -1,8 +1,35 @@
 # Human Workflow Tasker
 
-Carry reviewed requirements and a selected solution through Steps 4–11 using ordinary files.
-Use a capable file-access agent for design, reconciliation, challenge, planning, build, verification, validation, and delivery.
-Add no runtime service or Python dependency for these methods.
+Carry approved requirements through workflow design, testing and delivery so the team can trace decisions back to the original request.
+
+**Who it helps**
+
+Teams moving from a chosen solution to a working handoff.
+
+## Why it matters
+
+A design can miss what a person actually does during a task.
+
+The review checks the user’s steps before the team builds and validates the result.
+
+## Quick start
+
+Gather reviewed requirements, the solution handoff and source files.
+
+1. Open [TASKER.md](TASKER.md) with a file-capable agent.
+2. Use the Step 4 request below with your file paths.
+
+**Expected result**
+
+The agent starts the workflow review with the supplied evidence.
+
+## Limits
+
+The process starts at Step 4. Complete the earlier decisions first.
+
+## Help
+
+See [the method](METHOD.md) for the remaining steps.
 
 ## Start
 
