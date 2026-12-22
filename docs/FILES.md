@@ -11,8 +11,6 @@ Keep selected intake in Input/ or its actual supplied location.
 Keep per-job request/input inventories, WORK, canonical decisions, review/evidence, and History under `Jobs/<job>/`.
 Keep current designs, baselines, stage reports/handoffs, and default built results under `Output/<job>/`.
 Preserve existing canonical equivalents and source-qualified IDs.
-Treat Examples/Weekly Brief/ and Examples/Reconciliation/ as synthetic practice sources.
-Preserve Examples requirements and selected source bytes.
 
 Before supplying selected evidence read [reference guidance](../References/README.md).
 Keep private historical source-review snapshots and maintenance archives outside this public template.

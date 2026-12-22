@@ -60,9 +60,4 @@ Keep WORK references and applied/pending effects separate from the decision ledg
 Keep existing jobs and originals unless their actual action and contents receive explicit authorization.
 Request Archive or Delete separately; review affected paths before either action.
 
-## Try a safe example
-
-> Read TASKER.md. Start "Weekly Brief Example" using Examples/Weekly Brief/ as synthetic practice data.
-> Produce Step 4 design only; preserve the example's scope and avoid external actions.
-
 Follow TASKER.md for stage methods. For file lookup see docs/FILES.md. For source-first checks follow docs/REVIEW_PROTOCOL.md.
