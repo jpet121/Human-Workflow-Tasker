@@ -14,27 +14,7 @@ The review checks the user’s steps before the team builds and validates the re
 
 ## Quick start
 
-Gather reviewed requirements, the solution handoff and source files.
-
-1. Open [TASKER.md](TASKER.md) with a file-capable agent.
-2. Use the Step 4 request below with your file paths.
-
-**Expected result**
-
-The agent starts the workflow review with the supplied evidence.
-
-## Limits
-
-The process starts at Step 4. Complete the earlier decisions first.
-
-## Help
-
-See [the method](METHOD.md) for the remaining steps.
-
-## Start
-
-Clone or download this repository. Open the extracted folder in your agent.
-Supply requirements, the solution handoff, and selected source locations:
+Open the extracted folder in a file-capable agent. Supply the reviewed requirements, solution handoff and source locations. Start at Step 4 of [the method](METHOD.md).
 
 ```text
 Read TASKER.md. Start Step 4 for "My job" using these requirements, solution, and selected sources.
