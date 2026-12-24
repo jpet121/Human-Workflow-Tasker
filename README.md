@@ -14,7 +14,7 @@ The review checks the user’s steps before the team builds and validates the re
 
 ## Quick start
 
-Open the extracted folder in a file-capable agent. Supply the reviewed requirements, solution handoff and source locations. Start at Step 4 of [the method](METHOD.md).
+Use this folder on its own with a file-capable agent. Supply your reviewed requirements, chosen solution and source files. Your own documents are enough. [Step 4](METHOD.md) is the first step here. You can start there without running another tool.
 
 ```text
 Read TASKER.md. Start Step 4 for "My job" using these requirements, solution, and selected sources.
@@ -36,5 +36,3 @@ Use each job's WORK.md for current status; infer no product acceptance from reus
 
 Keep books, private jobs, outputs, source-review snapshots, and historical archives outside source publication.
 Supply relevant sources locally; preserve their originals.
-Start with [Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)
-and [Simplest Solution](https://github.com/jpet121/Simplest-Solution-Tasker) when earlier handoffs are missing.
