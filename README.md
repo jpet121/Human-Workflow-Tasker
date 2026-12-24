@@ -1,38 +1,11 @@
 # Human Workflow Tasker
 
-Carry approved requirements through workflow design, testing and delivery so the team can trace decisions back to the original request.
+Take an approved solution through workflow design, testing and delivery with a handoff at each stage.
 
-**Who it helps**
+Give a file-capable agent the requirements, chosen solution and authorized step. Start with [these prompts](START_HERE.md).
 
-Teams moving from a chosen solution to a working handoff.
+Use `python -B list_jobs.py` to see recorded progress. An empty result means no listed jobs. Inspect flagged checkpoints before relying on their status. Listing never starts work.
 
-## Why it matters
+Find current results in Output/label/ and the next action in Jobs/label/WORK.md. Follow [the stage guide](TASKER.md) to resume. Finish [cleanup](docs/FINAL_CLEANUP.md) before technical verification. Preserve the [decisions](decision.md), [lessons](LESSONS.md) and [license](LICENSE).
 
-A design can miss what a person actually does during a task.
-
-The review checks the user’s steps before the team builds and validates the result.
-
-## Quick start
-
-Use this folder on its own with a file-capable agent. Supply your reviewed requirements, chosen solution and source files. Your own documents are enough. [Step 4](METHOD.md) is the first step here. You can start there without running another tool.
-
-```text
-Read TASKER.md. Start Step 4 for "My job" using these requirements, solution, and selected sources.
-Preserve IDs and exclusions. Save the workflow design, Step 5 handoff, checks, and checkpoint.
-```
-
-Read [START_HERE.md](START_HERE.md) for every stage, resume, decisions, bugs, and pause prompts.
-Follow [TASKER.md](TASKER.md) in stage order.
-Finish Step 8 with [the cleanup checklist](docs/FINAL_CLEANUP.md), existing tests, and an inline before-and-after visual.
-Find continuity under `Jobs/<job>/` and stage results under `Output/<job>/`.
-Let the agent create Input, Jobs, and Output when needed; Git omits empty folders.
-
-Record each build's decisions in its canonical job ledger and apply changes before the next affected action.
-Preserve actual reasons, prior choices, source identities, bugs, and applicable advisory lessons.
-Require fresh source-first review and repair at each authorized build stage.
-Keep genuine intended-person validation, owner approval, and external release authority separate.
-Read [the file map](docs/FILES.md) and [review protocol](docs/REVIEW_PROTOCOL.md).
-Use each job's WORK.md for current status; infer no product acceptance from reusable-method maintenance.
-
-Keep books, private jobs, outputs, source-review snapshots, and historical archives outside source publication.
-Supply relevant sources locally; preserve their originals.
+Use [practice cases](docs/PRACTICE.md) before handling a live project. See [recovery](docs/WORK_RECORDS.md) for interruptions and [legacy migration](docs/LEGACY_MIGRATION.md) for older checkpoints. Keep private jobs and working inputs outside published copies.

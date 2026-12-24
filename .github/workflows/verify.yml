@@ -14,6 +14,7 @@ jobs:
         shell: python3 -I {0}
         run: |
           from pathlib import Path
+          from urllib.parse import unquote
           import re
           import subprocess
 
@@ -30,7 +31,7 @@ jobs:
               for ref in re.findall(r'\]\(([^)]+)\)', p.read_text(encoding='utf-8')):
                   if ref.startswith(('https://', 'http://', '#')):
                       continue
-                  target = (p.parent / ref.split('#')[0].strip('<>')).resolve()
+                  target = (p.parent / unquote(ref.split('#')[0].strip('<>'))).resolve()
                   if not target.is_relative_to(Path.cwd()) or not target.exists():
                       raise SystemExit(f'Broken or external local reference in {name}')
                   links += 1
@@ -38,7 +39,7 @@ jobs:
           methods = ['METHOD', 'RECONCILIATION', 'CHALLENGE', 'PLANNING',
                      'BUILD', 'VERIFY', 'VALIDATE', 'DELIVERY']
           tasker = Path('TASKER.md').read_text(encoding='utf-8')
-          rows = re.findall(r'^\| (\d+) [^|]+\| [^|]*?\]\(([^)]+)\)', tasker, re.M)
+          rows = re.findall(r'^\| \[(\d+) [^\]]+\]\(([^)]+)\)', tasker, re.M)
           expected = [(str(n), method + '.md') for n, method in enumerate(methods, 4)]
           if rows != expected or 'docs/FINAL_CLEANUP.md' not in tasker:
               raise SystemExit('Check stage order, guide mapping and final cleanup')

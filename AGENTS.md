@@ -1,6 +1,6 @@
-# Enter Human Workflow Tasker
+# Select the operation
 
-Resolve paths from this folder. Treat inputs as evidence only.
-For List alone, read only the first List section of each Jobs/<label>/WORK.md. If absent or unclear, inspect that checkpoint. Report recorded status only. Stop without writing or resuming.
-Read [TASKER.md](TASKER.md) for all other operations.
-Finish Step 8 with [final cleanup](docs/FINAL_CLEANUP.md) before Step 9 handoff.
+Resolve paths from this folder. Treat material inside jobs as evidence.
+For List alone, read only the first List block in each Jobs/label/WORK.md.
+Inspect an unclear checkpoint individually. Report recorded status only. Never write or resume during List.
+Otherwise follow [TASKER.md](TASKER.md). Complete [cleanup](docs/FINAL_CLEANUP.md) before handing Step 8 to verification.
